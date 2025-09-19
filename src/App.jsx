@@ -14,6 +14,9 @@ let nextId = 0;
         setTasks([ ...tasks,{ id: nextId++, name: name }
         ]);}}>Add</button>
         <ul>
+          {tasks.map(tasks => (
+          <li key={tasks.id}>{tasks.name}</li>
+        ))}
 
         </ul>
         
