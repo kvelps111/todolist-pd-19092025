@@ -15,9 +15,9 @@ let nextId = 0;
         ]);}}>Add</button>
         <ul>
           {tasks.map(tasks => (
-          <li key={tasks.id}>{tasks.name}</li>
+          <li key={tasks.id}>{tasks.name} <button onClick={() => {setTasks(tasks.filter(t => t.id !== tasks.id));}} >Delete</button></li>
         ))}
-
+  
         </ul>
         
         
